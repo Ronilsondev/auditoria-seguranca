@@ -85,7 +85,7 @@ Evidências: `evidencias/04-smb/`
 ## 📸 Evidências dos testes
 
 ### Reconhecimento de rede
-![Resultado Nmap](evidencias/01-reconhecimento/nmap-servicos.png)
+![Resultado Nmap](evidencias/01-reconhecimento/nmap-servicos.txt)
 
 ### Auditoria Web — DVWA
 
