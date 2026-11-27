@@ -1,0 +1,6 @@
+AUDITORIA WEB - DVWA
+Data: sex 27 nov 2026 12:44:13 -03
+Alvo: 192.168.3.65
+Aplicação: Damn Vulnerable Web Application
+URL: http://192.168.3.65/dvwa/
+Nível de segurança: Low

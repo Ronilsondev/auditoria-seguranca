@@ -1,0 +1,24 @@
+AUDITORIA WEB - SQL INJECTION
+
+Alvo: Metasploitable 2
+Aplicação: DVWA
+Endereço: http://192.168.3.65/dvwa/
+Nível de segurança: Low
+
+Teste 1:
+Entrada: 1
+Resultado: Retorno de um usuário específico.
+
+Teste 2:
+Entrada: 1' OR '1'='1
+Resultado: Retorno de vários registros.
+
+Conclusão:
+A aplicação demonstrou vulnerabilidade a SQL Injection.
+A entrada fornecida alterou a condição lógica da consulta SQL,
+permitindo retornar registros além daquele solicitado originalmente.
+
+Recomendação:
+Utilizar consultas parametrizadas (Prepared Statements),
+validar os dados recebidos e aplicar o princípio do menor privilégio
+nas contas utilizadas para acessar o banco de dados.

@@ -1,0 +1,7 @@
+.env
+*.log
+*.pcap
+*.cap
+__pycache__/
+.venv/
+venv/

@@ -1,0 +1,22 @@
+AUDITORIA WEB - XSS REFLECTED
+
+Alvo: Metasploitable 2
+Aplicação: DVWA
+Nível de segurança: Low
+
+Entrada utilizada:
+<script>alert('Teste XSS')</script>
+
+Resultado:
+O navegador executou o JavaScript e exibiu
+uma janela de alerta com a mensagem "Teste XSS".
+
+Conclusão:
+Foi identificada uma vulnerabilidade de
+Cross-Site Scripting (XSS) refletido.
+
+Recomendação:
+Aplicar codificação contextual de saída,
+validar e tratar entradas do usuário,
+utilizar políticas de segurança de conteúdo (CSP)
+e evitar inserir dados não confiáveis diretamente no HTML.

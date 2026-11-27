@@ -1,0 +1,65 @@
+AUDITORIA SMB - SAMBA
+
+Alvo: 192.168.3.65
+Portas: 139/tcp e 445/tcp
+Serviço: Samba 3.0.20-Debian
+
+1. ENUMERAÇÃO DE COMPARTILHAMENTOS
+
+Comando:
+smbclient -L //192.168.3.65 -N
+
+Resultado:
+Acesso anônimo aceito.
+Compartilhamentos identificados:
+- print$
+- tmp
+- opt
+- IPC$
+- ADMIN$
+
+2. TESTE DE LEITURA
+
+Comando:
+smbclient //192.168.3.65/tmp -N -c 'ls'
+
+Resultado:
+Listagem de arquivos permitida sem autenticação.
+
+3. TESTE NO COMPARTILHAMENTO OPT
+
+Comando:
+smbclient //192.168.3.65/opt -N -c 'ls'
+
+Resultado:
+NT_STATUS_ACCESS_DENIED
+
+4. TESTE DE ESCRITA
+
+Arquivo de teste:
+auditoria-teste.txt
+
+Resultado:
+Envio do arquivo ao compartilhamento tmp permitido
+sem autenticação.
+
+5. TESTE DE EXCLUSAO
+
+Resultado:
+Comando de exclusão executado sem apresentar erro.
+Arquivo temporário de teste removido.
+
+CONCLUSAO
+
+Foi identificada uma configuração insegura no
+compartilhamento tmp, que permite acesso anônimo
+com leitura e escrita.
+
+RECOMENDACOES
+
+- Desabilitar acesso anônimo quando não necessário.
+- Restringir permissões de leitura e escrita.
+- Aplicar controle de acesso por usuário e grupo.
+- Evitar compartilhamentos temporários expostos.
+- Atualizar o Samba para uma versão suportada.
+- Monitorar acessos e alterações nos compartilhamentos.
