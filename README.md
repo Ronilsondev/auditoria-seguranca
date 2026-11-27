@@ -82,6 +82,25 @@ Foram identificados os compartilhamentos disponíveis por meio de acesso anônim
 
 Evidências: `evidencias/04-smb/`
 
+## 📸 Evidências dos testes
+
+### Reconhecimento de rede
+![Resultado Nmap](evidencias/01-reconhecimento/nmap-servicos.png)
+
+### Auditoria Web — DVWA
+
+**SQL Injection**
+
+![SQL Injection](evidencias/03-dvwa/sqli-low.png)
+
+**XSS Reflected**
+
+![XSS Reflected](evidencias/03-dvwa/xss-reflected.png)
+
+**Interface DVWA**
+
+![DVWA](evidencias/03-dvwa/dvwa.png)
+
 ## ⚠️ Vulnerabilidades identificadas
 
 | Serviço / Aplicação | Vulnerabilidade | Resultado |
